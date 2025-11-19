@@ -1,0 +1,28 @@
+  .education-section {
+    margin-bottom: 45px;
+  }
+
+  .education-list {
+    margin-top: 25px;
+  }
+
+  .education-item {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fff5f5; /* Light reddish background for consistency */
+    border-radius: 6px;
+    border-left: 4px solid #ff6b6b;
+  }
+
+  .education-level {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+  }
+
+  .education-details {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.8;
+  }

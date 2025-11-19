@@ -1,0 +1,38 @@
+.achievements-section {
+  margin-bottom: 45px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+  margin-top: 25px;
+}
+
+.achievements-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.achievements-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.achievements-list li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 14px;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.8;
+}
+
+.achievements-list li::before {
+  content: "•";
+  position: absolute;
+  left: 5px;
+  color: #ff6b6b;
+  font-weight: bold;
+  font-size: 1.2rem;
+}

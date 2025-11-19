@@ -1,0 +1,22 @@
+/* Footer Styles */
+.cv-footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ccc;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.cv-footer a {
+  color: #0077cc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.cv-footer a:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
